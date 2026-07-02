@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Simples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Cadastro de Clientes</h1>
+
+    <div class="formulario">
+
+        <input type="text" id="nome" placeholder="Nome">
+
+        <input type="email" id="email" placeholder="E-mail">
+
+        <button onclick="salvar()">Salvar</button>
+
+    </div>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+
+        <tbody id="tabela">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
